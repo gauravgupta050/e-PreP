@@ -1,0 +1,10 @@
+app:
+  cookie:
+    secure: true
+    same-site: Strict
+  payment:
+    allow-demo-purchase: false
+logging:
+  level:
+    root: INFO
+    org.springframework.security: WARN
